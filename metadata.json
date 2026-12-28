@@ -1,0 +1,6 @@
+{
+  "name": "MINDLOOP",
+  "description": "Interactive brain puzzle game featuring Pattern Hunter, Rule Breaker with Rule Shift mechanics, Memory Loop, and Daily Mind Challenge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

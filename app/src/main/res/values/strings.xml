@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">MINDLOOP</string>
+    <string name="tagline">Think differently. Play smarter.</string>
+    <string name="play_now">PLAY NOW</string>
+    <string name="continue_playing">Continue Playing</string>
+    <string name="daily_challenge">Daily Mind Challenge</string>
+    <string name="daily_subtitle">Three crisp puzzles refreshed every day</string>
+    <string name="rule_shift">RULE SHIFT</string>
+    <string name="rule_shift_desc">The rule just changed. Observe closely before you answer.</string>
+    <string name="mode_pattern_hunter">Pattern Hunter</string>
+    <string name="mode_pattern_hunter_desc">Spot missing numbers, shapes, colors, and sequences.</string>
+    <string name="mode_rule_breaker">Rule Breaker</string>
+    <string name="mode_rule_breaker_desc">Crack hidden rules and adapt through live Rule Shifts.</string>
+    <string name="mode_memory_loop">Memory Loop</string>
+    <string name="mode_memory_loop_desc">Memorize symbol sequences and echo them back.</string>
+    <string name="mode_daily_desc">Complete today\'s 3-puzzle mix to extend your streak.</string>
+    <string name="hint">Hint</string>
+    <string name="hide_hint">Hide Hint</string>
+    <string name="next_level">Next Level</string>
+    <string name="try_again">Try Again</string>
+    <string name="reveal_logic">Show Solution</string>
+    <string name="retry_level">Retry</string>
+    <string name="back_to_home">Back to Home</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_modes">Modes</string>
+    <string name="nav_stats">Stats</string>
+    <string name="nav_settings">Settings</string>
+    <string name="settings_title">Settings</string>
+    <string name="stats_title">Stats &amp; Progress</string>
+    <string name="modes_title">Game Modes</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_hint">Toggle puzzle hint</string>
+    <string name="cd_mindloop_logo">MINDLOOP logo</string>
+    <string name="cd_daily_banner">Daily Mind Challenge geometric banner</string>
+</resources>
